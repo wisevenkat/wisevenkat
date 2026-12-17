@@ -2,7 +2,7 @@
 
 # Hi, I'm Venkatesh Athiyannan 👋
 
-### Senior DevOps Engineer | AWS Cloud | Platform Engineering | Infrastructure as Code
+### Senior DevOps Engineer | AWS Cloud | Platform Engineering | Infrastructure as Code | AI Agent
 
 Building reliable cloud platforms through automation, Infrastructure as Code, CI/CD, and observability.
 
